@@ -1,21 +1,17 @@
 # Uzbek Imtiaz Cheema
 
-**Computer science · Information security · Digital investigation**
+**Security · Applied ML · Algorithms · Web**
 
-I build practical tools for investigating data and reviewing system designs. My work spans digital investigation, applied machine learning, and defensive security.
+![Primary languages across 14 repositories: Python 8, HTML 4, JavaScript 1, TypeScript 1](./language-mix.svg)
 
-## Featured projects
+<sub>Snapshot · Dec 2026 · GitHub’s primary language per repository. Profile repo and projects without a reported language excluded.</sub>
 
-| Project | What it explores |
+| Project | Proof |
 | --- | --- |
-| [Belfry Lite](https://github.com/Cheema24/belfry-lite) | Tools for digital investigation. |
-| [ResNet image classification](https://github.com/Cheema24/Investigating-Deep-Learning-Techniques-for-Image-Classification-ResNet-Model) | A PyTorch experiment in image classification, data augmentation, and class imbalance on a COCO subset. |
-| [London rail network optimisation](https://github.com/Cheema24/London-Transport-Rail-Network-Optimisation-Kruskal-) | Applying Kruskal’s algorithm to a transport network. |
+| [Belfry Lite](https://github.com/Cheema24/belfry-lite) | Digital investigation · HTML |
+| [ResNet image classification](https://github.com/Cheema24/Investigating-Deep-Learning-Techniques-for-Image-Classification-ResNet-Model) | PyTorch · COCO subset |
+| [Flowers17 transfer learning](https://github.com/Cheema24/COMP1818-flowers17-transfer-learning) | Image classification · Python |
+| [London rail optimisation](https://github.com/Cheema24/London-Transport-Rail-Network-Optimisation-Kruskal-) | Kruskal’s algorithm · Python |
+| [Personal Finance Tool](https://github.com/Cheema24/Personal-Finance-Tool) | Finance web app · JavaScript |
 
-## In the homelab
-
-I’m building a local security review service for cloud designs. The first version uses S3 examples to map data flows, check access controls, and suggest fixes for public access, broad IAM permissions, and missing TLS enforcement.
-
-## Activity
-
-[Contribution activity](https://github.com/Cheema24#contribution-activity) · [Public repositories](https://github.com/Cheema24?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/uzbek-cheema-43b111198/)
+[All public projects](https://github.com/Cheema24?tab=repositories&type=public) · [GitHub activity](https://github.com/Cheema24#contribution-activity) · [LinkedIn](https://www.linkedin.com/in/uzbek-cheema-43b111198/)
