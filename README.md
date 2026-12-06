@@ -1,40 +1,21 @@
-# 👋 Hi there, I'm Uzbek Imtiaz Cheema
+# Uzbek Imtiaz Cheema
 
-I'm a Computer Science student focused on Information Security and currently working on **Belfry**, a detective/investigation tool.
+**Computer science · Information security · Digital investigation**
 
----
+I build practical tools for investigating data and reviewing system designs. My work spans digital investigation, applied machine learning, and defensive security.
 
-## 🧠 About Me
+## Featured projects
 
-I use my GitHub to document projects where I apply core computer science concepts to practical and investigative-style problems. My work focuses on understanding how data is structured, processed, and analysed, and how system design decisions affect performance and scalability.
+| Project | What it explores |
+| --- | --- |
+| [Belfry Lite](https://github.com/Cheema24/belfry-lite) | Tools for digital investigation. |
+| [ResNet image classification](https://github.com/Cheema24/Investigating-Deep-Learning-Techniques-for-Image-Classification-ResNet-Model) | A PyTorch experiment in image classification, data augmentation, and class imbalance on a COCO subset. |
+| [London rail network optimisation](https://github.com/Cheema24/London-Transport-Rail-Network-Optimisation-Kruskal-) | Applying Kruskal’s algorithm to a transport network. |
 
----
+## In the homelab
 
-## 📊 GitHub Stats
+I’m building a local security review service for cloud designs. The first version uses S3 examples to map data flows, check access controls, and suggest fixes for public access, broad IAM permissions, and missing TLS enforcement.
 
-![Followers](https://img.shields.io/github/followers/Cheema24?label=Followers&style=flat)
-![Stars](https://img.shields.io/github/stars/Cheema24?affiliations=OWNER%2CCOLLABORATOR&style=flat)
-![Profile Views](https://komarev.com/ghpvc/?username=Cheema24&style=flat)
+## Activity
 
-<p>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Cheema24&theme=transparent" alt="Cheema24's GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Cheema24&theme=transparent" alt="Cheema24's repositories by language" />
-</p>
-
-![GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Cheema24&theme=transparent)
-
-![GitHub contribution streak](https://streak-stats.demolab.com?user=Cheema24&theme=transparent&hide_border=true)
-
----
-
-## 🚀 Current Focus
-
-- Information Security  
-- Digital Investigation  
-- Building the **Belfry** project  
-
----
-
-## 🔗 Connect
-
-[My GitHub](https://github.com/Cheema24)
+[Contribution activity](https://github.com/Cheema24#contribution-activity) · [Public repositories](https://github.com/Cheema24?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/uzbek-cheema-43b111198/)
